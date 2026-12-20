@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #0f172a;
+  background: #f8fafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f8fafc;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(99, 102, 241, 0.08), transparent 32%),
+    linear-gradient(135deg, #f8fafc 0%, #f1f5f9 50%, #eef2f7 100%);
+}
+
+/* Keep the existing Tailwind layouts while presenting their dark surfaces in light mode. */
+[class~="bg-slate-950"],
+[class~="bg-slate-950/80"],
+[class~="bg-slate-950/70"],
+[class~="bg-slate-950/60"],
+[class~="bg-slate-950/50"],
+[class~="bg-slate-950/40"],
+[class~="bg-slate-950/20"],
+[class~="bg-slate-900"],
+[class~="bg-slate-900/80"],
+[class~="bg-slate-900/70"],
+[class~="bg-slate-900/60"],
+[class~="bg-slate-900/50"] {
+  background-color: #ffffff !important;
+}
+
+[class~="bg-slate-800"],
+[class~="bg-slate-700"] {
+  background-color: #f1f5f9 !important;
+}
+
+:where([class~="text-white"]:not([class~="bg-indigo-500"]):not([class~="bg-indigo-600"]):not([class~="bg-blue-600"]):not([class~="bg-emerald-500"]):not([class~="bg-emerald-600"]):not([class~="bg-gradient-to-r"]):not([class~="bg-gradient-to-br"])) {
+  color: #0f172a !important;
+}
+
+[class~="text-slate-50"],
+[class~="text-slate-100"] {
+  color: #1e293b !important;
+}
+
+[class~="text-slate-200"] {
+  color: #334155 !important;
+}
+
+[class~="text-slate-300"] {
+  color: #475569 !important;
+}
+
+[class~="text-slate-400"] {
+  color: #64748b !important;
+}
+
+[class~="border-white/5"],
+[class~="border-white/10"],
+[class~="border-white/15"],
+[class~="border-white/20"],
+[class~="border-white/25"],
+[class~="border-slate-700"],
+[class~="border-slate-800"] {
+  border-color: #e2e8f0 !important;
+}
+
+[class~="hover:bg-slate-800"]:hover,
+[class~="hover:bg-slate-900"]:hover {
+  background-color: #e2e8f0 !important;
+}
+
+.bg-gradient-to-r [class~="text-white"],
+.bg-gradient-to-br [class~="text-white"] {
+  color: #ffffff !important;
+}
+
+.bg-gradient-to-r [class~="bg-slate-950/20"],
+.bg-gradient-to-br [class~="bg-slate-950/20"] {
+  background-color: rgba(15, 23, 42, 0.2) !important;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(248, 248, 250, 0.821);
+}

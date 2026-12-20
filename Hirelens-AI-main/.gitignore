@@ -1,0 +1,54 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.coverage
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+
+# Frontend builds
+dist/
+build/
+
+# Test and reporting output
+coverage/
+playwright-report/
+test-results/
+tests/__snapshots__/
+
+# Uploaded/generated application files
+uploads/
+tmp/
+temp/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs and archives
+*.log
+*.zip
